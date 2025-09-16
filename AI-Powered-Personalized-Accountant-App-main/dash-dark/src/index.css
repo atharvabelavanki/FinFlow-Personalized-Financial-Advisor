@@ -1,0 +1,149 @@
+/*@import "tailwindcss";*/
+
+/*:root {*/
+/*  --bg-primary: #0f172a;*/
+/*  --bg-secondary: #1e293b;*/
+/*  --bg-card: #1e293b;*/
+/*  --text-primary: #f8fafc;*/
+/*  --text-secondary: #94a3b8;*/
+/*  --text-muted: #64748b;*/
+/*  --border-color: #334155;*/
+/*  --accent-blue: #6366f1;*/
+/*  --accent-green: #34d399;*/
+/*  --accent-yellow: #fbbf24;*/
+/*  --accent-red: #ef4444;*/
+/*}*/
+
+/** {*/
+/*  margin: 0;*/
+/*  padding: 0;*/
+/*  box-sizing: border-box;*/
+/*}*/
+
+/*.scrollbar-none::-webkit-scrollbar {*/
+/*  width: 0px;*/
+/*  background: transparent;*/
+/*}*/
+
+/*.scrollbar-none {*/
+/*  scrollbar-width: none; !* Firefox *!*/
+/*}*/
+
+/*html, body, #root {*/
+/*  height: 100%;*/
+/*}*/
+
+/*body {*/
+/*  font-family: "Inter", sans-serif;*/
+/*  background-color: #080f26;*/
+/*  color: var(--text-primary);*/
+/*  line-height: 1.5;*/
+/*}*/
+
+/*button {*/
+/*  cursor: pointer;*/
+/*  font-family: "Inter", sans-serif;*/
+/*}*/
+
+/*a {*/
+/*  color: var(--accent-blue);*/
+/*  text-decoration: none;*/
+/*}*/
+
+@import "tailwindcss";
+/*@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');*/
+
+:root {
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-card: #1e293b;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --border-color: #334155;
+  --accent-blue: #6366f1;
+  --accent-green: #34d399;
+  --accent-yellow: #fbbf24;
+  --accent-red: #ef4444;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+.scrollbar-none {
+  scrollbar-width: none; /* Firefox */
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #080f26;
+  color: var(--text-primary);
+  line-height: 1.5;
+  margin-top: -1.2rem;
+}
+
+/* Button styles */
+button {
+  cursor: pointer;
+  font-family: "Inter", sans-serif;
+}
+
+a {
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+
+/* 🔥 Hide Google Translate Toolbar & Banner */
+#goog-gt-tt,
+.goog-te-banner-frame,
+.goog-te-balloon-frame {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0px !important;
+}
+
+/* 🔥 Prevent Google Translate From Shifting Layout */
+body > .skiptranslate {
+  display: none !important;
+}
+
+/* 🔥 Hide "Powered by Google" Branding */
+.goog-te-gadget span {
+  display: none !important; /* Hides "Powered by Google" text */
+}
+
+/* 🔥 Keep Google Translate Dropdown Visible */
+.goog-te-gadget {
+  font-size: 14px !important;
+  display: inline-block !important;
+  visibility: visible !important;
+}
+
+/* 🔥 Style Google Translate Dropdown */
+.goog-te-combo {
+  padding: 6px;
+  border-radius: 5px;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  font-size: 14px;
+}
+
+/* 🔥 Hide Google Translate Iframe */
+iframe.goog-te-banner-frame {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0px !important;
+}
